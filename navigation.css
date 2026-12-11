@@ -1,0 +1,10 @@
+.dpnav{position:relative;background:white;color:#111;padding:.8em;z-index:40}
+.dpnav [hidden]{display:none!important}.dpnav ul{list-style:none;margin:0;padding:0}
+.dpnav :is(.dp-panel,.dp-links){display:flex;align-items:center;gap:1.4em;flex-wrap:wrap}
+.dpnav :is(a,button,summary){color:inherit;font:inherit;cursor:pointer;padding:.5em;display:inline-block}
+.dpnav button{background:transparent;border:1px solid transparent}.dpnav :focus-visible{outline:2px solid currentColor}
+.dpnav .dp-cta{color:white;background:#111;padding:.8em 1.1em}
+.dpnav.ready :is(.dp-links>li>.sub-menu,details form){position:absolute;top:100%;left:0;right:0;background:white;padding:2em;box-shadow:0 14px 30px #0002;max-height:65vh;overflow:auto}
+.dpnav.ready .dp-links>li>.sub-menu{display:grid;gap:1.5em;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.dpnav .sub-menu>li>a{font-weight:bold}.dpnav .sub-menu .sub-menu a{font-weight:400}
+@media(max-width:860px){.dpnav :is(.dp-panel,.dp-links){display:block}.dpnav.ready :is(.dp-links>li>.sub-menu,details form){position:static;box-shadow:none;padding:1em;max-height:none}}
